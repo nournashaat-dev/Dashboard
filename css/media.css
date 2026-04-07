@@ -1,0 +1,102 @@
+/*Extra Small screen*/
+@media screen and (max-width: 640px) {
+  .sidebar {
+    display: none;
+  }
+  .main {
+    width: 100%;
+    margin: 0;
+  }
+  .header-caption {
+    width: 90%;
+    display: flex;
+    justify-content: center;
+  }
+  .header-user {
+    width: 100%;
+  }
+  .card {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 2.5fr 1.2fr;
+    grid-auto-columns: 1fr;
+    gap: 10px 20px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "modern-activities modern-activities modern-activities"
+      "last-transactions last-transactions last-transactions"
+      "monthly-bills monthly-bills monthly-bills";
+  }
+
+  .grid2-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 10px;
+
+    grid-template-areas:
+      "Budget"
+      "expenses"
+      "account-summary"
+      "payments";
+  }
+}
+/* Small screen*/
+@media screen and (min-width: 641px) and (max-width: 1024px) {
+  .sidebar {
+    display: none;
+  }
+  .main {
+    width: 100%;
+    margin: 0;
+  }
+  .header-caption {
+    width: 45%;
+  }
+  .header-user {
+    width: 30%;
+  }
+  .cards-container {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+  .card {
+    width: 33%;
+  }
+  .container {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    gap: 10px 20px;
+    grid-template-areas:
+      "modern-activities monthly-bills"
+      "last-transactions last-transactions";
+  }
+  .grid2-container {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 10px;
+
+    grid-template-areas:
+      "expenses account-summary"
+      "Budget payments";
+  }
+}
+/* large screen screen*/
+@media screen and (min-width: 1024px) {
+  .card {
+    width: 33%;
+  }
+  .cards-container {
+    display: flex;
+    flex-wrap: nowrap;
+  }
+}
+/*x large screen*/
+@media screen and (min-width: 1280px) {
+}
+/*XXL screen*/
+@media screen and (min-width: 1536px) {
+}
