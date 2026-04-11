@@ -840,7 +840,6 @@ span {
 .chart-grouped {
   padding: 0 32px;
   display: flex;
-  flex-wrap: wrap;
   margin-top: 20px;
 }
 
